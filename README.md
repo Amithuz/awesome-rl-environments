@@ -54,6 +54,7 @@ Companies that grew from human-data and labeling work and now build environments
 - **[Surge AI](https://surge.ai)** — Bootstrapped human-data leader now building RL environments in-house.
 - **[Scale AI](https://scale.com)** — Data-labeling incumbent extending into agents and environments via Forge.
 - **[Mercor](https://mercor.com)** — Expert marketplace offering domain-specific environments at frontier scale.
+- **[Creeks](https://creeks.ai)** — Expert-written training data and RL environments in code, clinical work and education, with an open-source audit tool for environment packs.
 
 ## Learn More
 
